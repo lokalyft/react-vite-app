@@ -1,0 +1,83 @@
+.app {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.counter-card {
+  width: min(420px, 100%);
+  padding: 40px;
+  box-sizing: border-box;
+  text-align: center;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.12);
+}
+
+.counter-card .eyebrow {
+  margin: 0 0 8px;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.count {
+  display: block;
+  margin: 24px 0;
+  color: #0f172a;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.counter-card button {
+  min-height: 44px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.counter-card button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.counter-card button:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 2px;
+}
+
+.counter-card button:disabled {
+  background: #cbd5e1;
+  cursor: not-allowed;
+}
+
+.counter-card h1 {
+  margin: 0;
+  color: #0f172a;
+  font-size: 40px;
+  line-height: 1.1;
+}
+
+@media (max-width: 480px) {
+  .counter-card {
+    padding: 32px 20px;
+  }
+
+  .actions {
+    grid-template-columns: 1fr;
+  }
+}
